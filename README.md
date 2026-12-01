@@ -6,7 +6,7 @@ Serveur local **gratuit** pour apprendre, enseigner et développer : Apache, PHP
 MariaDB et phpMyAdmin, pilotés depuis un tableau de bord clair, avec un
 gestionnaire de bases de données intégré.
 
-> Version **0.5.0** · Windows 64 bits (installateur ou archive ZIP)
+> Version **0.6.0** · Windows 64 bits (installateur ou archive ZIP)
 > Gratuit pour l'apprentissage, l'enseignement et le développement local —
 > voir [LICENCE.md](LICENCE.md)
 
@@ -52,6 +52,7 @@ administrateur.
   - **listes de choix sur les clés étrangères** à la saisie ;
   - éditeur SQL avec **autocomplétion**, favoris et historique ;
   - **onglets de requêtes** exécutées en parallèle, avec mode côte à côte ;
+  - **zoom** et **mode présentation** pour la vidéoprojection ;
   - concepteur, générateur de requêtes, recherche ;
   - routines, déclencheurs, événements et comptes ;
   - import SQL et CSV ; export SQL, CSV, JSON et Markdown.
