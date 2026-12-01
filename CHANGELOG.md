@@ -2,6 +2,19 @@
 
 Les versions les plus récentes sont en haut.
 
+## 0.6.0
+
+- **Zoom** séparé sur la requête SQL et sur les résultats (100 à 300 %), avec
+  possibilité d’afficher une seule des deux zones.
+- **Mode présentation** (`F8`) pour la vidéoprojection : interface allégée,
+  texte agrandi, tables et thème clair à la demande.
+- Autocomplétion : `INNER`, `LEFT`, `RIGHT` et `CROSS JOIN` proposés partout,
+  y compris après une première jointure ; la condition de la table jointe est
+  suggérée en premier.
+- Coloration SQL complétée (`RIGHT`, `OUTER`, `CROSS`, `DISTINCT`, `UNION`,
+  `BETWEEN`, `AVG`, `MIN`, `MAX`…) et formatage des jointures sur des lignes
+  séparées.
+
 ## 0.5.0
 
 - **Onglets de requêtes SQL** dans MonolithStack Data : exécution en parallèle,
